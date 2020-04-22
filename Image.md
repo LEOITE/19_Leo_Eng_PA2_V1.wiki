@@ -1,1 +1,0 @@
-![](https://www.google.com/search?q=image+arrow&rlz=1C1CHBD_enSG809SG809&sxsrf=ALeKk03gNK7mL3-9-oMyvGMcJ-dQe0b8eA:1587525964990&tbm=isch&source=iu&ictx=1&fir=HwZcT0QTW9ZdjM%253A%252Cl-1zOfS8ztvfsM%252C_&vet=1&usg=AI4_-kQd4YU7lwJbXG_64tIKecHvtSdS7A&sa=X&ved=2ahUKEwis2NuJi_voAhUDWCsKHSerAPUQ9QEwAHoECAoQMA#imgrc=HwZcT0QTW9ZdjM:)
